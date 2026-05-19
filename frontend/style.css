@@ -1,0 +1,13 @@
+html {
+  color-scheme: dark;
+}
+
+:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+.comment-content {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
